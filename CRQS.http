@@ -1,0 +1,19 @@
+@CRQS_HostAddress = http://localhost:5004
+
+GET {{CRQS_HostAddress}}/api/Orders
+Accept: application/json
+
+###
+GET {{CRQS_HostAddress}}/api/Orders/1
+Accept: application/json
+
+###
+POST {{CRQS_HostAddress}}/api/Orders
+Content-Type: application/json
+Accept: application/json
+
+{
+  "id": 4,
+  "address": "1 Melno Park",
+  "itemCount": 6
+}
